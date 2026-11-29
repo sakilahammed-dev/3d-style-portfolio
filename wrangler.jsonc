@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "portfolio",
+  "name": "3d",
   "compatibility_date": "2026-11-27",
   "observability": {
     "enabled": true
