@@ -7,7 +7,6 @@ import {
   BsVolumeUpFill,
   BsFullscreen,
   BsFullscreenExit,
-  BsFillHouseDoorFill,
 } from "react-icons/bs";
 import { MdVideoLibrary } from "react-icons/md";
 import { galleryVideos } from "../../utils/galleryData.js";
@@ -17,7 +16,6 @@ export default function GalleryPage({
   audioRef,
   target,
   cameraReset,
-  onHome,
 }) {
   const [selectedVideo, setSelectedVideo] = useState(galleryVideos[0]);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -289,24 +287,12 @@ export default function GalleryPage({
       <div className="fixed inset-0 bg-grid opacity-60 pointer-events-none"></div>
 
       <div className="relative w-full min-h-full p-2.5 md:p-5 flex flex-col justify-between border border-neutral-300">
-        {/* Header - Clean with Home Button */}
-        <div className="w-full flex items-center justify-between pb-1.5 md:pb-2 border-b border-neutral-300/80 shrink-0">
-          <div className="flex items-center gap-2">
-            <MdVideoLibrary className="w-5 h-5 md:w-7 md:h-7 text-neutral-800" />
-            <h1 className="text-lg md:text-2xl font-black tracking-tight text-neutral-900">
-              {t.title}
-            </h1>
-          </div>
-          {onHome && (
-            <button
-              onClick={onHome}
-              type="button"
-              className="inline-flex items-center gap-2 px-3 py-1.5 md:px-4 md:py-2 rounded-xl bg-neutral-900 text-white hover:bg-neutral-800 font-bold text-xs md:text-sm font-mono tracking-wider cursor-pointer shadow-md shadow-neutral-500/20 active:scale-95 transition-all select-none"
-            >
-              <BsFillHouseDoorFill className="w-3.5 h-3.5 md:w-4 md:h-4" />
-              <span>{language === "bn" ? "হোমে ফিরুন" : "Home"}</span>
-            </button>
-          )}
+        {/* Header */}
+        <div className="w-full flex items-center gap-2 pb-1.5 md:pb-2 border-b border-neutral-300/80 shrink-0">
+          <MdVideoLibrary className="w-5 h-5 md:w-7 md:h-7 text-neutral-800" />
+          <h1 className="text-lg md:text-2xl font-black tracking-tight text-neutral-900">
+            {t.title}
+          </h1>
         </div>
 
         {/* Video Player Section with Center Tap Play/Pause & Sleek Overlay */}

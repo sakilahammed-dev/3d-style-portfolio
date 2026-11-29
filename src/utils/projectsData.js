@@ -1165,9 +1165,6 @@ export const projects = [
     can: "images/projects/UnnotoKhabar/UnnotoKhabarCan.webp",
     images: [
       { src: "images/projects/UnnotoKhabar/unnoto_banner.webp", alt: "উন্নত খাবার - সুস্থ জীবনের সমাহার" },
-      { src: "images/projects/UnnotoKhabar/1.webp", alt: "অর্গানিক ফুড ক্যাটালগ ও প্রিমিয়াম প্যাকিং" },
-      { src: "images/projects/UnnotoKhabar/2.webp", alt: "১-ক্লিক এক্সপ্রেস চেকআউট" },
-      { src: "images/projects/UnnotoKhabar/3.webp", alt: "লাইভ কুরিয়ার ট্র্যাকিং" },
     ],
     description: {
       en: "Unnoto Khabar is a full-stack, enterprise-grade organic food e-commerce platform built with Next.js 16, TypeScript, Tailwind CSS, Prisma, and PostgreSQL. Features 1-click express checkout, live order tracking, and dynamic district delivery calculations.",

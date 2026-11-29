@@ -205,9 +205,9 @@ export default function SceneWrapper({
           }
         >
           {target && target === "Contact_Red_Text_Target" ? (
-            <ContactPage language={language} setTarget={setTarget} onHome={handleCameraReset} />
+            <ContactPage language={language} setTarget={setTarget} />
           ) : (
-            <AboutMe language={language} setTarget={setTarget} onHome={handleCameraReset} />
+            <AboutMe language={language} setTarget={setTarget} />
           )}
         </AttachHtmlToMesh>
       )}
@@ -225,7 +225,6 @@ export default function SceneWrapper({
             target={target}
             cameraReset={cameraReset}
             navKey={navKey}
-            onHome={handleCameraReset}
           />
         </AttachHtmlToMesh>
       )}
@@ -244,7 +243,6 @@ export default function SceneWrapper({
             target={target}
             cameraReset={cameraReset}
             navKey={navKey}
-            onHome={handleCameraReset}
           />
         </AttachHtmlToMesh>
       )}
@@ -264,7 +262,6 @@ export default function SceneWrapper({
             audioRef={audioRef}
             target={target}
             cameraReset={cameraReset}
-            onHome={handleCameraReset}
           />
         </AttachHtmlToMesh>
       )}
